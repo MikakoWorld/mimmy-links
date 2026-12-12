@@ -14,7 +14,7 @@
 
 .home-banners {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 10px;
 }
 
@@ -800,4 +800,28 @@
 .home-jump-menu .menu-panel a:focus-visible {
   outline: 2px solid var(--accent-deep);
   outline-offset: 2px;
+}
+
+.home-zone-other {
+  --zone-bg: linear-gradient(144deg, #e9e6fa, #e8f4ff);
+  --zone-clip: polygon(0 var(--zone-cut), 100% 0, 100% 100%, 0 100%);
+  padding-bottom: max(48px, env(safe-area-inset-bottom));
+}
+
+.home-detail-other {
+  --home-ink: #242855;
+  --home-muted: #475075;
+  --home-line: #c1c7e7;
+  --home-accent: #50448f;
+  --home-tile: #f9faff;
+  --home-bg: #f3f2ff;
+  margin-top: 0;
+}
+
+.home-other-plot-link {
+  display: inline-block;
+  margin-top: 5px;
+  color: var(--home-accent);
+  font-size: 0.9rem;
+  overflow-wrap: anywhere;
 }
