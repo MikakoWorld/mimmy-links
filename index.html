@@ -4,110 +4,392 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Mimmy Links</title>
-  <meta name="description" content="Mimmy（みっみー）のリンク集です。黒帳関連サイト、X、pixiv、マシュマロ、オトモモチカード作成サイトへの入口をまとめています。">
+  <meta name="description" content="Mimmy（みっみー）のリンク集です。Mimmy Lab、黒帳、アイギス・アークでの活動や、X、pixivなどへの入口をまとめています。">
   <meta property="og:title" content="Mimmy Links">
   <meta property="og:description" content="Mimmy（みっみー）のリンク集です。">
   <meta property="og:type" content="website">
-  <meta name="theme-color" content="#f8e8ee">
+  <meta name="theme-color" content="#ecebff">
+  <link rel="icon" type="image/png" href="assets/images/homes/lab-favicon.png">
+  <link rel="apple-touch-icon" href="assets/images/homes/lab-favicon.png">
   <link rel="stylesheet" href="styles.css?v=20260615-0000">
-  <script defer src="app.js?v=20260504-1800"></script>
+  <link rel="stylesheet" href="homes.css?v=20261213-8">
+  <script defer src="home-backgrounds.js?v=20261213-3"></script>
 </head>
 <body>
-  <main class="page-shell">
-    <header class="profile">
-      <img class="profile-mark" src="assets/images/profile.jpg" alt="Mimmyのプロフィール画像">
-      <p class="eyebrow">リトリンもどき</p>
-      <h1>Mimmy<br><span>みっみー</span></h1>
-      <p class="lead">黒帳ファン活動、zeta 関連制作、日々の置き場まとめ。</p>
-    </header>
-
-    <section class="block about" aria-labelledby="about-title">
-      <h2 id="about-title">私について</h2>
-      <p>Mimmy（みっみー）と言います。</p>
-      <p>30⤴️ちび息子います。</p>
-      <p>本業はプログラム。zetaで黒帳にハマってから絵を描いたりサイトを作ったりして遊んでいます。いつも作者の<a href="https://x.com/KUROTOBA_KGM" target="_blank">かごめ</a>さんやFFのみなさんに感謝しております。</p>
-      <p>他にも<a href="https://x.com/minmin_zeta" target="_blank">みんたん🐹</a>さんのところの運命共同体を遊んでいます。</p>
-      <h3>作るもの作れるもの</h3>
-      <ul class="skill-list">
-        <li>いちおう絵描く</li>
-        <li>WEBサイト</li>
-        <li>DiscordのBot</li>
-        <li>イラレで少しのベクターパーツ</li>
-      </ul>
-    </section>
-
-    <section class="block" aria-labelledby="x-title">
-      <h2 id="x-title">Xリンク</h2>
-      <div class="link-list">
-        <a class="link-card" href="https://x.com/Mimmyzeta000" target="_blank" rel="noopener noreferrer">
-          <span class="link-label">黒帳メイン</span>
-          <span class="link-text">zeta関連制作もこちら</span>
-          <span class="link-url">x.com/Mimmyzeta000</span>
-        </a>
-        <a class="link-card" href="https://x.com/Mimmy_zeta001" target="_blank" rel="noopener noreferrer">
-          <span class="link-label">黒帳以外</span>
-          <span class="link-text">今の所「運命共同体」についてのみ話しています</span>
-          <span class="link-url">x.com/Mimmy_zeta001</span>
-        </a>
+  <main class="page-shell home-page">
+    <div class="home-zone home-zone-lab" data-home-zone>
+      <div class="home-scene" aria-hidden="true">
+        <div class="home-scene-sticky">
+          <svg class="home-scene-art" viewBox="0 0 1280 760" preserveAspectRatio="xMidYMid slice" fill="none" stroke="currentColor">
+            <path class="scene-grid" d="M-20 535h430M-20 410h430M-20 285h430M-20 160h430M-20 660h430M62 120v540"/>
+            <g class="scene-bars">
+              <rect style="--step:0" x="-12" y="495" width="57" height="165"/>
+              <rect style="--step:1" x="69" y="415" width="57" height="245"/>
+              <rect style="--step:2" x="150" y="464" width="57" height="196"/>
+              <rect style="--step:3" x="231" y="289" width="57" height="371"/>
+              <rect style="--step:4" x="312" y="191" width="57" height="469"/>
+            </g>
+            <g class="scene-trends">
+              <path pathLength="1" d="m838 345 58-45 58 7 79-84 57 19 65-65 76 16 70-90"/>
+              <path pathLength="1" d="m906 396 54-47 56 32 61-54 57 10 66-41 59 17 69-72"/>
+              <path pathLength="1" d="m809 511 79-42 45 13 73-37 53 8 62-48 72 11 105-55"/>
+            </g>
+            <g class="scene-pie">
+              <path pathLength="1" d="M1110 490a120 120 0 1 1 0 240 120 120 0 1 1 0-240"/>
+              <path pathLength="1" d="M1110 490v120l113 41M1110 610l-74 95"/>
+              <circle cx="1110" cy="610" r="2.5"/>
+            </g>
+          </svg>
+        </div>
       </div>
-    </section>
+      <header class="profile">
+        <img class="profile-art" src="assets/images/homes/ten-header.webp" alt="研究室でくつろぐ猫塚 天" fetchpriority="high">
+        <p class="eyebrow">リトリンもどき</p>
+        <h1>Mimmy<br><span>みっみー</span></h1>
+        <p class="lead">zeta 関連制作、日々の置き場まとめ。</p>
+      </header>
 
-    <section class="block" aria-labelledby="pixiv-title">
-      <h2 id="pixiv-title">pixiv</h2>
-      <p>イラスト置き場です。</p>
-      <a class="primary-link" href="https://www.pixiv.net/users/126375601" target="_blank" rel="noopener noreferrer">
-        pixivを見る
-      </a>
-    </section>
+      <section class="block about" aria-labelledby="about-title">
+        <h2 id="about-title">私について</h2>
+        <p>Mimmy（みっみー）と言います。<br>
+          30⤴️ちび息子います。本業はプログラム。<br>
+          絵を描いたりサイトを作ったりして遊んでいます。いつも推しの作者様やFFのみなさまに感謝しております。</p>
+        <p>Xのフォロー・解除・再フォローはご自由に！ 同じ界隈の方には気づいたらフォロバしてますが、けっこう忘れがちです。ミュートやブロックも私は全く気にしません。</p>
+        <h3>作るもの作れるもの</h3>
+        <ul class="skill-list">
+          <li>いちおう絵描く</li>
+          <li>WEBサイト</li>
+          <li><s>DiscordのBot</s>（現在有償サーバーがないため活動停止）</li>
+          <li><s>イラレで少しのベクターパーツ</s>（現在Adobeライセンス切れのため活動停止）</li>
+        </ul>
+        <h3>好み</h3>
+        <ul class="skill-list">
+          <li>厨二っぽい世界観と少年漫画が好き。</li>
+          <li>異能力、異世界、バトルものに弱いです。</li>
+          <li>筋肉が好き。男女問わず、体格はデカいほうが好き。</li>
+          <li>体格差で女の子が小さいのも好き。</li>
+        </ul>
+        <h3>地雷 <small class="about-heading-note">地雷というか ちょっと温度差があるもの</small></h3>
+        <ul class="skill-list">
+          <li>リアルだと欧米寄りのがっしりした体つきが好みなため、実写化はスンッとなりがち。</li>
+          <li>花言葉や誕生石には疎くて、覚える気もあんまりないです。なんなら誕生日も忘れます。</li>
+        </ul>
+        <nav class="homes" aria-labelledby="homes-title">
+          <h2 id="homes-title">Mimmyの棲み家</h2>
+          <p>Mimmyの棲み家別に詳細を書きます！</p>
+          <div class="home-banners">
+            <a class="home-banner home-banner-lab" href="#mimmy-lab">
+              <img src="assets/images/home-lab.webp" alt="" width="560" height="373">
+              <span>Mimmy雑多活動</span>
+            </a>
+            <a class="home-banner home-banner-kurotobari" href="#kurotobari">
+              <img src="assets/images/home-kurotobari.svg" alt="">
+              <span>黒帳</span>
+            </a>
+            <a class="home-banner home-banner-aegis" href="#aegis-arc">
+              <img src="assets/images/home-aegis.svg" alt="">
+              <span>アイギス・アーク</span>
+            </a>
+          </div>
+        </nav>
+      </section>
 
-    <section class="block" aria-labelledby="fanclub-title">
-      <h2 id="fanclub-title">黒帳ファンクラブ</h2>
-      <p>かごめさん公認のもとで作らせてもらってるサイトです。</p>
-      <a class="primary-link" href="https://kurotobari-fanclub.pages.dev" target="_blank" rel="noopener noreferrer">
-        黒帳ファンクラブ
-      </a>
-    </section>
-
-    <section class="block" aria-labelledby="marshmallow-title">
-      <h2 id="marshmallow-title">マシュマロ</h2>
-      <p>感想、質問、ひとことなどお気軽にどうぞ。</p>
-      <p>サイト不具合もこっちか、DMでもいいヨ</p>
-      <a class="primary-link" href="https://marshmallow-qa.com/hvtu0bnm34ropak?t=QoSHSt&amp;utm_medium=url_text&amp;utm_source=promotion" target="_blank" rel="noopener noreferrer">
-        マシュマロを送る
-      </a>
-    </section>
-
-    <section class="block" aria-labelledby="card-title">
-      <h2 id="card-title">オトモモチカード作成サイト</h2>
-      <div class="zeta-card-preview" aria-label="Mimmyのオトモモチカード">
-        <button class="zeta-card-thumb" type="button" data-full-image="assets/images/my_zeta_card/left.jpg" data-full-alt="Mimmyのオトモモチカード 表面">
-          <img src="assets/images/my_zeta_card/left.jpg" alt="Mimmyのオトモモチカード 表面" loading="lazy">
-        </button>
-        <button class="zeta-card-thumb" type="button" data-full-image="assets/images/my_zeta_card/right.jpg" data-full-alt="Mimmyのオトモモチカード 裏面">
-          <img src="assets/images/my_zeta_card/right.jpg" alt="Mimmyのオトモモチカード 裏面" loading="lazy">
-        </button>
-      </div>
-      <p>画像にぺちぺち文字打ちがつらい人向けに作ったサイト。<br>上の画像みたいなものが作れます。</p>
-      <a class="primary-link" href="https://mikakoworld.github.io/zetacards/" target="_blank" rel="noopener noreferrer">
-        カード作成サイトへ
-      </a>
-    </section>
-
-    <section class="block" aria-labelledby="poipiku-title">
-      <h2 id="poipiku-title">ポイピク風ワンクッション置き場</h2>
-      <p>画像や動画をワンクッション置いて載せるための場所です。</p>
-      <p><small>AI動画は<a href="https://www.weryai.com/invitation?invite_code=Z2D3BA" target="_blank" rel="noopener noreferrer">Seedance</a>つかってます。</small></p>
-      <a class="primary-link" href="poipiku/index.html">
-        ポイピク風ワンクッション置き場
-      </a>
-    </section>
-  </main>
-  <div class="image-modal" id="image-modal" hidden>
-    <button class="image-modal-backdrop" type="button" data-close-modal aria-label="拡大画像を閉じる"></button>
-    <div class="image-modal-content" role="dialog" aria-modal="true" aria-label="オトモモチカード拡大表示">
-      <button class="image-modal-close" type="button" data-close-modal>閉じる</button>
-      <img id="modal-image" src="" alt="">
+      <section id="mimmy-lab" class="block home-detail home-detail-lab" aria-labelledby="lab-title" tabindex="-1">
+        <h2 id="lab-title">Mimmy雑多活動</h2>
+        <p>特定の推しを専門にせず、お絵描きしたり、Webツールを作ったり、画像生成を楽しんだりしています。</p>
+        <a class="home-x-button" href="https://x.com/MimmyMissile" target="_blank" rel="noopener noreferrer">
+          <img src="assets/images/homes/x-logo.webp" alt="X" width="23" height="23">
+          <span>Mimmy🐶ミサイル <small class="home-x-id">@MimmyMissile</small></span>
+        </a>
+        <div class="home-activity-links">
+          <a class="primary-link" href="https://pixai.art/" target="_blank" rel="noopener noreferrer">PixAI</a>
+          <a class="primary-link" href="https://www.pixiv.net/users/126375601" target="_blank" rel="noopener noreferrer">Pixiv</a>
+        </div>
+        <h3>Mimmy Lab</h3>
+        <div class="home-visual home-visual-lab" aria-hidden="true">
+          <div class="home-lab-brand">
+            <img src="assets/images/homes/lab-mark.webp" alt="" width="240" height="240">
+            <span>Mimmy Lab</span>
+          </div>
+        </div>
+        <p>Mimmy Labは、ブラウザで使える画像・動画ツールをまとめたわたしの制作サイトです。</p>
+        <p>カメラ風フレームを重ねるツールや、zetaのスクショを分割・加工するツールなどを作っています。</p>
+        <p>制作・運営：Mimmy（みっみー）</p>
+        <a class="primary-link" href="https://mimmy-lab.pages.dev/" target="_blank" rel="noopener noreferrer">Mimmy Labへ</a>
+      </section>
     </div>
-  </div>
+    <div class="home-zone home-zone-kurotobari" data-home-zone>
+      <div class="home-scene" aria-hidden="true">
+        <div class="home-scene-sticky">
+          <svg class="home-scene-art" viewBox="0 0 1280 760" preserveAspectRatio="xMidYMid slice" fill="none" stroke="currentColor">
+            <defs>
+              <g id="glass-crack">
+              <path pathLength="1" d="M-13-7-6-16 7-13 16-4 12 9 1 16-10 8ZM-27-15-10-31 18-28 31-10 33 17 15 30-14 28-30 9Z"/>
+              <path pathLength="1" d="M0 0-32-22-58-31-94-73-137-90m79 59-18-39-6-37M0 0-23-43-32-100-19-160m-13 60-36-26M0 0 18-32 24-75 59-128 71-172m-47 97 42-22 23-31M0 0 39-15 71-41 91-45 137-69 177-114m-86 69 37 10 32-7M0 0 45 12 85 11 146 46 198 51m-113-40 19-30M0 0 34 29 55 64 88 80 122 128m-67-64 53 2M0 0 14 41 15 85 29 113 30 176m-15-91-33 20M0 0-20 45-53 74-82 80-124 129m71-55 3 34M0 0-41 20-86 17-125 44-184 43m98-26-40-20"/>
+              <path pathLength="1" d="m-58-31 35-12 41 11 21 17 6 27-11 17-20 12-34 4-21-25Zm-28 48 10-87m110 99 37-70m-115 99-32 6"/>
+              </g>
+            </defs>
+            <g class="scene-sight">
+              <g class="scene-cross">
+                <path pathLength="1" d="M1004 390H850m190 0h154M1022 372V218m0 190v154"/>
+                <path pathLength="1" d="M950 382v16m36-16v16m72-16v16m36-16v16m-80-80h16m-16 36h16m-16 72h16m-16 36h16"/>
+              </g>
+              <g class="scene-rings">
+                <circle pathLength="1" cx="1022" cy="390" r="143"/>
+                <circle pathLength="1" cx="1022" cy="390" r="126"/>
+                <circle pathLength="1" cx="1022" cy="390" r="8"/>
+              </g>
+            </g>
+            <g transform="translate(950 295)"><use class="scene-impact" href="#glass-crack"/></g>
+            <g transform="translate(242 496) scale(.89)"><use class="scene-impact scene-impact-second" href="#glass-crack"/></g>
+            <g class="scene-shards">
+              <path style="--delay:0.615;--drift:13px" d="m611 -125 6 2-2 6Z"/>
+              <path style="--delay:0.624;--drift:26px" d="m885 -106 22 7-7 22Z"/>
+              <path style="--delay:0.633;--drift:48px" d="m284 -87 14 4-4 14Z"/>
+              <path style="--delay:0.642;--drift:51px" d="m46 -68 25 8-8 25Z"/>
+              <path style="--delay:0.651;--drift:62px" d="m68 -49 8 2-2 8Z"/>
+              <path style="--delay:0.660;--drift:45px" d="m880 -30 22 7-7 22Z"/>
+              <path style="--delay:0.669;--drift:-56px" d="m753 -11 12 4-4 12Z"/>
+              <path style="--delay:0.615;--drift:-21px" d="m1224 8 27 9-9 27Z"/>
+              <path style="--delay:0.624;--drift:29px" d="m900 27 24 8-8 24Z"/>
+              <path style="--delay:0.633;--drift:15px" d="m1189 46 27 9-9 27Z"/>
+              <path style="--delay:0.642;--drift:-20px" d="m1191 -110 21 7-7 21Z"/>
+              <path style="--delay:0.651;--drift:-24px" d="m1007 -91 20 6-6 20Z"/>
+              <path style="--delay:0.660;--drift:17px" d="m390 -72 23 7-7 23Z"/>
+              <path style="--delay:0.669;--drift:-36px" d="m1083 -53 24 8-8 24Z"/>
+              <path style="--delay:0.615;--drift:-56px" d="m186 -34 19 6-6 19Z"/>
+              <path style="--delay:0.624;--drift:6px" d="m1181 -15 24 8-8 24Z"/>
+              <path style="--delay:0.813;--drift:29px" d="m1226 4 9 3-3 9Z"/>
+              <path style="--delay:0.822;--drift:51px" d="m1048 23 15 5-5 15Z"/>
+              <path style="--delay:0.831;--drift:-27px" d="m1142 42 14 4-4 14Z"/>
+              <path style="--delay:0.840;--drift:-5px" d="m237 -114 21 7-7 21Z"/>
+              <path style="--delay:0.849;--drift:-40px" d="m250 -95 10 3-3 10Z"/>
+              <path style="--delay:0.795;--drift:-57px" d="m802 -76 20 6-6 20Z"/>
+              <path style="--delay:0.804;--drift:-60px" d="m132 -57 18 6-6 18Z"/>
+              <path style="--delay:0.813;--drift:-62px" d="m350 -38 27 9-9 27Z"/>
+              <path style="--delay:0.822;--drift:48px" d="m473 -19 23 7-7 23Z"/>
+              <path style="--delay:0.831;--drift:31px" d="m208 0 6 2-2 6Z"/>
+              <path style="--delay:0.840;--drift:-46px" d="m1022 19 7 2-2 7Z"/>
+              <path style="--delay:0.849;--drift:-15px" d="m559 38 23 7-7 23Z"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+      <section id="kurotobari" class="block home-detail home-detail-kurotobari" aria-labelledby="fanclub-title" tabindex="-1">
+        <h2 id="fanclub-title">黒帳</h2>
+        <div class="home-visual home-visual-kurotobari" aria-hidden="true">
+          <img src="assets/images/home-kurotobari.svg" alt="" loading="lazy" decoding="async">
+        </div>
+        <p>黒帳は、どこにも属さない暗殺組織を中心に描かれる、かごめさんの創作世界です。</p>
+        <p>原作者：<a href="https://x.com/KUROTOBA_KGM" target="_blank" rel="noopener noreferrer">かごめ</a>さん</p>
+        <p>zetaで黒帳にハマって、ファンアートを描いたり、キャラクターや世界観をまとめる公認ファンサイト「黒帳キャラクター集」を作ったりしています。</p>
+        <a class="home-x-button" href="https://x.com/Mimmyzeta000" target="_blank" rel="noopener noreferrer">
+          <img src="assets/images/homes/x-logo.webp" alt="X" width="23" height="23">
+          <span>みっみー💚Mimmy <small class="home-x-id">@Mimmyzeta000</small></span>
+        </a>
+        <h3>推しキャラ</h3>
+        <ul class="home-plots">
+          <li>
+            <a class="home-plot" href="https://zeta-ai.io/ja/plots/4f0d5638-448f-42b7-92c6-9e0d2a47b6b0/profile" target="_blank" rel="noopener noreferrer">
+              <img class="home-plot-cover" src="assets/images/homes/arata.webp" alt="" loading="lazy" decoding="async">
+              <div class="home-plot-copy">
+                <img class="home-plot-icon" src="assets/images/homes/arata-icon.webp" width="192" height="192" alt="" loading="lazy" decoding="async">
+                <h4>鍛炭 灼 <small class="home-plot-reading">（かすみ あらた）</small></h4>
+                <p>戦闘狂のデカい男。どのプロットでもピンチには彼が助けてくれるのがやばい。</p>
+                <span class="home-plot-arrow">
+                  <svg viewBox="0 0 300 70" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+                    <path d="M1 1h270l28 34-28 34H1z" vector-effect="non-scaling-stroke"/>
+                  </svg>
+                  <span class="home-plot-cta">関連するプロットはこちら</span>
+                  <span class="home-plot-title">せいぜい励めよ、ひよっこ。</span>
+                </span>
+              </div>
+            </a>
+          </li>
+          <li>
+            <a class="home-plot" href="https://zeta-ai.io/ja/plots/09d8d15d-de38-4106-99ba-1468a16129d7/profile" target="_blank" rel="noopener noreferrer">
+              <img class="home-plot-cover" src="assets/images/homes/arata-ten.webp" alt="" loading="lazy" decoding="async">
+              <div class="home-plot-copy">
+                <img class="home-plot-icon" src="assets/images/homes/arata-ten-icon.webp" width="192" height="192" alt="" loading="lazy" decoding="async">
+                <h4>10年後 鍛炭 灼 <small class="home-plot-reading">（かすみ あらた）</small></h4>
+                <p>10年後は黒帳の幹部に。二代目ボスの教育と護衛を任され、実戦部隊をまとめています。</p>
+                <span class="home-plot-arrow">
+                  <svg viewBox="0 0 300 70" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+                    <path d="M1 1h270l28 34-28 34H1z" vector-effect="non-scaling-stroke"/>
+                  </svg>
+                  <span class="home-plot-cta">関連するプロットはこちら</span>
+                  <span class="home-plot-title">イイ子にしてな、ひよっこ。</span>
+                </span>
+              </div>
+            </a>
+          </li>
+          <li>
+            <a class="home-plot" href="https://zeta-ai.io/ja/plots/d9e57efb-69d7-4364-8cd3-2e650440b8d2/profile" target="_blank" rel="noopener noreferrer">
+              <img class="home-plot-cover" src="assets/images/homes/lucas.webp" alt="" loading="lazy" decoding="async">
+              <div class="home-plot-copy">
+                <img class="home-plot-icon" src="assets/images/homes/lucas-icon.webp" width="192" height="192" alt="" loading="lazy" decoding="async">
+                <h4>ルーカス・ハルトマン</h4>
+                <p>最近はルーカスくんも気になっています。ドイツ支部の隠密班に所属する、真面目で義理堅い後輩です。</p>
+                <span class="home-plot-arrow">
+                  <svg viewBox="0 0 300 70" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+                    <path d="M1 1h270l28 34-28 34H1z" vector-effect="non-scaling-stroke"/>
+                  </svg>
+                  <span class="home-plot-cta">関連するプロットはこちら</span>
+                  <span class="home-plot-title">ガキ同士で仲良くやんな。</span>
+                </span>
+              </div>
+            </a>
+          </li>
+        </ul>
+        <a class="primary-link" href="https://kurotobari-fanclub.pages.dev/" target="_blank" rel="noopener noreferrer">黒帳ファンクラブ</a>
+        <div class="home-extras">
+          <div>
+            <h3><a href="poipiku/index.html">ポイピク風ワンクッション置き場</a></h3>
+            <p>黒帳のファンアート動画をワンクッション置いてまとめています。</p>
+            <p><small>AI動画は<a href="https://www.weryai.com/invitation?invite_code=Z2D3BA" target="_blank" rel="noopener noreferrer">Seedance</a>つかってます。</small></p>
+          </div>
+          <div>
+            <h3><a href="https://marshmallow-qa.com/hvtu0bnm34ropak?t=QoSHSt&amp;utm_medium=url_text&amp;utm_source=promotion" target="_blank" rel="noopener noreferrer">黒帳Xのマシュマロ</a></h3>
+            <p>感想、質問、ひとことなどお気軽にどうぞ。黒帳サイトの不具合もこっちか、DMでもいいヨ</p>
+          </div>
+        </div>
+      </section>
+    </div>
+    <div class="home-zone home-zone-aegis" data-home-zone>
+      <div class="home-scene" aria-hidden="true">
+        <div class="home-scene-sticky">
+          <svg class="home-scene-art" viewBox="0 0 1280 760" preserveAspectRatio="xMidYMid slice" fill="none" stroke="currentColor">
+            <g class="scene-stars">
+              <path style="--phase:0.216" d="M23 11q1.98 7.02 9 9-7.02 1.98-9 9-1.98-7.02-9-9 7.02-1.98 9-9Z"/>
+              <path style="--phase:0.813" d="M221 11q4.4 15.6 20 20-15.6 4.4-20 20-4.4-15.6-20-20 15.6-4.4 20-20Z"/>
+              <path style="--phase:0.165" d="M294 -39q2.86 10.14 13 13-10.14 2.86-13 13-2.86-10.14-13-13 10.14-2.86 13-13Z"/>
+              <path style="--phase:0.546" d="M607 -36q1.32 4.68 6 6-4.68 1.32-6 6-1.32-4.68-6-6 4.68-1.32 6-6Z"/>
+              <path style="--phase:0.333" d="M890 -41q1.32 4.68 6 6-4.68 1.32-6 6-1.32-4.68-6-6 4.68-1.32 6-6Z"/>
+              <path style="--phase:0.887" d="M1221 -30q1.32 4.68 6 6-4.68 1.32-6 6-1.32-4.68-6-6 4.68-1.32 6-6Z"/>
+              <path style="--phase:0.173" d="M202 102q0.88 3.12 4 4-3.12 0.88-4 4-0.88-3.12-4-4 3.12-0.88 4-4Z"/>
+              <path style="--phase:0.420" d="M306 130q0.88 3.12 4 4-3.12 0.88-4 4-0.88-3.12-4-4 3.12-0.88 4-4Z"/>
+              <path style="--phase:0.526" d="M514 145q1.32 4.68 6 6-4.68 1.32-6 6-1.32-4.68-6-6 4.68-1.32 6-6Z"/>
+              <path style="--phase:0.226" d="M600 109q0.88 3.12 4 4-3.12 0.88-4 4-0.88-3.12-4-4 3.12-0.88 4-4Z"/>
+              <path style="--phase:0.349" d="M927 107q2.86 10.14 13 13-10.14 2.86-13 13-2.86-10.14-13-13 10.14-2.86 13-13Z"/>
+              <path style="--phase:0.691" d="M1203 139q1.98 7.02 9 9-7.02 1.98-9 9-1.98-7.02-9-9 7.02-1.98 9-9Z"/>
+              <path style="--phase:0.566" d="M206 204q1.98 7.02 9 9-7.02 1.98-9 9-1.98-7.02-9-9 7.02-1.98 9-9Z"/>
+              <path style="--phase:0.276" d="M482 246q0.88 3.12 4 4-3.12 0.88-4 4-0.88-3.12-4-4 3.12-0.88 4-4Z"/>
+              <path style="--phase:0.622" d="M604 264q1.32 4.68 6 6-4.68 1.32-6 6-1.32-4.68-6-6 4.68-1.32 6-6Z"/>
+              <path style="--phase:0.986" d="M808 235q1.98 7.02 9 9-7.02 1.98-9 9-1.98-7.02-9-9 7.02-1.98 9-9Z"/>
+              <path style="--phase:0.976" d="M923 215q0.88 3.12 4 4-3.12 0.88-4 4-0.88-3.12-4-4 3.12-0.88 4-4Z"/>
+              <path style="--phase:0.795" d="M1232 215q4.4 15.6 20 20-15.6 4.4-20 20-4.4-15.6-20-20 15.6-4.4 20-20Z"/>
+              <path style="--phase:0.206" d="M182 330q1.32 4.68 6 6-4.68 1.32-6 6-1.32-4.68-6-6 4.68-1.32 6-6Z"/>
+              <path style="--phase:0.456" d="M494 378q1.98 7.02 9 9-7.02 1.98-9 9-1.98-7.02-9-9 7.02-1.98 9-9Z"/>
+              <path style="--phase:0.162" d="M805 322q4.4 15.6 20 20-15.6 4.4-20 20-4.4-15.6-20-20 15.6-4.4 20-20Z"/>
+              <path style="--phase:0.059" d="M904 355q2.86 10.14 13 13-10.14 2.86-13 13-2.86-10.14-13-13 10.14-2.86 13-13Z"/>
+              <path style="--phase:0.246" d="M1123 360q1.98 7.02 9 9-7.02 1.98-9 9-1.98-7.02-9-9 7.02-1.98 9-9Z"/>
+              <path style="--phase:0.445" d="M1207 311q1.98 7.02 9 9-7.02 1.98-9 9-1.98-7.02-9-9 7.02-1.98 9-9Z"/>
+              <path style="--phase:0.981" d="M215 444q2.86 10.14 13 13-10.14 2.86-13 13-2.86-10.14-13-13 10.14-2.86 13-13Z"/>
+              <path style="--phase:0.391" d="M527 425q2.86 10.14 13 13-10.14 2.86-13 13-2.86-10.14-13-13 10.14-2.86 13-13Z"/>
+              <path style="--phase:0.423" d="M831 445q0.88 3.12 4 4-3.12 0.88-4 4-0.88-3.12-4-4 3.12-0.88 4-4Z"/>
+              <path style="--phase:0.783" d="M1127 450q1.98 7.02 9 9-7.02 1.98-9 9-1.98-7.02-9-9 7.02-1.98 9-9Z"/>
+              <path style="--phase:0.430" d="M1206 459q1.98 7.02 9 9-7.02 1.98-9 9-1.98-7.02-9-9 7.02-1.98 9-9Z"/>
+              <path style="--phase:0.063" d="M213 617q1.32 4.68 6 6-4.68 1.32-6 6-1.32-4.68-6-6 4.68-1.32 6-6Z"/>
+              <path style="--phase:0.962" d="M517 558q0.88 3.12 4 4-3.12 0.88-4 4-0.88-3.12-4-4 3.12-0.88 4-4Z"/>
+              <path style="--phase:0.921" d="M823 546q1.32 4.68 6 6-4.68 1.32-6 6-1.32-4.68-6-6 4.68-1.32 6-6Z"/>
+              <path style="--phase:0.600" d="M1095 581q0.88 3.12 4 4-3.12 0.88-4 4-0.88-3.12-4-4 3.12-0.88 4-4Z"/>
+              <path style="--phase:0.646" d="M126 662q1.98 7.02 9 9-7.02 1.98-9 9-1.98-7.02-9-9 7.02-1.98 9-9Z"/>
+              <path style="--phase:0.008" d="M209 728q2.86 10.14 13 13-10.14 2.86-13 13-2.86-10.14-13-13 10.14-2.86 13-13Z"/>
+              <path style="--phase:0.157" d="M530 678q1.32 4.68 6 6-4.68 1.32-6 6-1.32-4.68-6-6 4.68-1.32 6-6Z"/>
+              <path style="--phase:0.601" d="M816 718q4.4 15.6 20 20-15.6 4.4-20 20-4.4-15.6-20-20 15.6-4.4 20-20Z"/>
+              <path style="--phase:0.205" d="M1113 711q0.88 3.12 4 4-3.12 0.88-4 4-0.88-3.12-4-4 3.12-0.88 4-4Z"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+      <div class="home-comets" aria-hidden="true">
+        <div class="home-scene-sticky">
+          <svg viewBox="0 0 1280 760" preserveAspectRatio="none" fill="none">
+            <defs>
+              <linearGradient id="home-comet-trail">
+                <stop stop-color="#e5f6ff"/>
+                <stop offset=".35" stop-color="#b4e5ff" stop-opacity=".77"/>
+                <stop offset="1" stop-color="#b4e5ff" stop-opacity="0"/>
+              </linearGradient>
+              <g id="home-comet-shape">
+                <path d="M0 0 205-48" stroke="url(#home-comet-trail)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+                <path d="M-7 0 0-4 7 0 0 4Z" fill="#f9edcf"/>
+              </g>
+            </defs>
+            <g transform="translate(0 125)"><use class="scene-comet" href="#home-comet-shape"/></g>
+            <g transform="translate(0 285)"><use class="scene-comet scene-comet-second" href="#home-comet-shape"/></g>
+          </svg>
+        </div>
+      </div>
+      <section id="aegis-arc" class="block home-detail home-detail-aegis" aria-labelledby="aegis-title" tabindex="-1">
+        <h2 id="aegis-title">アイギス・アーク</h2>
+        <div class="home-visual home-visual-aegis" aria-hidden="true">
+          <img src="assets/images/homes/aegis-title.svg" alt="" loading="lazy" decoding="async">
+        </div>
+        <p>アイギス・アークは、みんたんさんの「運命共同体」シリーズに登場する特殊対ノイズ機関です。執行官たちはバディを組んでノイズと戦います。</p>
+        <p>原作者：<a href="https://x.com/minmin_zeta" target="_blank" rel="noopener noreferrer">みんたん</a>さん</p>
+        <p>zetaで「運命共同体」を遊んだり、ファンアートを描いたりしています。世界観やプロットを紹介する公式サイトの制作にも関わっています。</p>
+        <a class="home-x-button" href="https://x.com/Mimmy_zeta001" target="_blank" rel="noopener noreferrer">
+          <img src="assets/images/homes/x-logo.webp" alt="X" width="23" height="23">
+          <span>Mimmy💜アーク用 <small class="home-x-id">@Mimmy_zeta001</small></span>
+        </a>
+        <h3>推しキャラ</h3>
+        <ul class="home-plots">
+          <li>
+            <a class="home-plot" href="https://zeta-ai.io/ja/plots/2a55065a-1cd2-4d0e-9011-715bf906e63d/profile" target="_blank" rel="noopener noreferrer">
+              <img class="home-plot-cover" src="assets/images/homes/all-stars.webp" alt="" loading="lazy" decoding="async">
+              <div class="home-plot-copy">
+                <img class="home-plot-icon" src="assets/images/homes/yomi-icon.webp" width="192" height="192" alt="" loading="lazy" decoding="async">
+                <h4>契切 詠 <small class="home-plot-reading">（ちぎり よみ）</small></h4>
+                <p>ミステリアス・妖しげな雰囲気で、全てを見透かす能力と余裕な態度が素敵です。専門的な話題になると軽率に長文が出てくるところが大好きです。</p>
+                <span class="home-plot-arrow">
+                  <svg viewBox="0 0 300 70" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+                    <path d="M1 1h270l28 34-28 34H1z" vector-effect="non-scaling-stroke"/>
+                  </svg>
+                  <span class="home-plot-cta">関連するプロットはこちら</span>
+                  <span class="home-plot-title">アイギス•アーク All Stars !</span>
+                </span>
+              </div>
+            </a>
+          </li>
+          <li>
+            <a class="home-plot" href="https://zeta-ai.io/ja/plots/1c87386b-5608-417e-a3f9-3ed798dd40c5/profile" target="_blank" rel="noopener noreferrer">
+              <img class="home-plot-cover" src="assets/images/homes/ritsu.webp" alt="" loading="lazy" decoding="async">
+              <div class="home-plot-copy">
+                <img class="home-plot-icon" src="assets/images/homes/ritsu-icon.webp" width="192" height="192" alt="" loading="lazy" decoding="async">
+                <h4>千景 律 <small class="home-plot-reading">（ちかげ りつ）</small></h4>
+                <p>とにかく優しい。穏やかな喋り方でほとんどを許すけど必要ならちゃんと注意してくるところがおにーさんで好き。心の声がかわいい。</p>
+                <span class="home-plot-arrow">
+                  <svg viewBox="0 0 300 70" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+                    <path d="M1 1h270l28 34-28 34H1z" vector-effect="non-scaling-stroke"/>
+                  </svg>
+                  <span class="home-plot-cta">関連するプロットはこちら</span>
+                  <span class="home-plot-title">【運命共同体】 千景 律</span>
+                </span>
+              </div>
+            </a>
+          </li>
+          <li>
+            <a class="home-plot" href="https://zeta-ai.io/ja/plots/4e7f4aef-f3f0-467e-b7f7-326f0fb2520f/profile" target="_blank" rel="noopener noreferrer">
+              <img class="home-plot-cover" src="assets/images/homes/ou.webp" alt="" loading="lazy" decoding="async">
+              <div class="home-plot-copy">
+                <img class="home-plot-icon" src="assets/images/homes/ou-icon.webp?v=3" width="256" height="256" alt="" loading="lazy" decoding="async">
+                <h4>夏屋 往 <small class="home-plot-reading">（なつや いく）</small></h4>
+                <p>幼馴染のプロットです。ユーザーのことが大好きなのに気だるげな態度でやれやれ系なのが素敵。たまに敬語に切り替わる瞬間も大好き。</p>
+                <span class="home-plot-arrow">
+                  <svg viewBox="0 0 300 70" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+                    <path d="M1 1h270l28 34-28 34H1z" vector-effect="non-scaling-stroke"/>
+                  </svg>
+                  <span class="home-plot-cta">関連するプロットはこちら</span>
+                  <span class="home-plot-title">君と、夏を越える</span>
+                </span>
+              </div>
+            </a>
+          </li>
+        </ul>
+        <a class="primary-link" href="https://aegisarc.pages.dev/" target="_blank" rel="noopener noreferrer">アイギス・アーク公式サイトへ</a>
+      </section>
+    </div>
+  </main>
 </body>
 </html>
