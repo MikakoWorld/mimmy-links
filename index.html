@@ -4,6 +4,19 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Mimmy Links</title>
+  <script>
+    (() => {
+      const destination = new URL("https://mimmy-lab.pages.dev/mimmy-links/");
+      // Keep the old page usable until the destination assets are published.
+      const publishedImage = new Image();
+      publishedImage.onload = () => {
+        destination.search = location.search;
+        destination.hash = location.hash;
+        location.replace(destination.href);
+      };
+      publishedImage.src = new URL("assets/images/ogp.jpg", destination).href;
+    })();
+  </script>
   <meta name="description" content="Mimmy（みっみー）のリンク集です。Mimmy Lab、黒帳、アイギス・アークでの活動や、X、pixivなどへの入口をまとめています。">
   <meta property="og:title" content="Mimmy Links">
   <meta property="og:description" content="Mimmy（みっみー）のリンク集。Mimmy Lab、黒帳、アイギス・アークでの制作や推し活をまとめています。">
