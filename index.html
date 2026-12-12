@@ -6,17 +6,31 @@
   <title>Mimmy Links</title>
   <meta name="description" content="Mimmy（みっみー）のリンク集です。Mimmy Lab、黒帳、アイギス・アークでの活動や、X、pixivなどへの入口をまとめています。">
   <meta property="og:title" content="Mimmy Links">
-  <meta property="og:description" content="Mimmy（みっみー）のリンク集です。">
+  <meta property="og:description" content="Mimmy（みっみー）のリンク集。Mimmy Lab、黒帳、アイギス・アークでの制作や推し活をまとめています。">
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Mimmy Links">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:url" content="https://mikakoworld.github.io/mimmy-links/">
+  <meta property="og:image" content="https://mikakoworld.github.io/mimmy-links/assets/images/ogp.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="猫塚 天のイラストと「Mimmy Links」のタイトル。Mimmy Lab・黒帳・アイギス・アーク。">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Mimmy Links">
+  <meta name="twitter:description" content="Mimmy（みっみー）のリンク集。Mimmy Lab、黒帳、アイギス・アークでの制作や推し活をまとめています。">
+  <meta name="twitter:image" content="https://mikakoworld.github.io/mimmy-links/assets/images/ogp.jpg">
+  <meta name="twitter:image:alt" content="猫塚 天のイラストと「Mimmy Links」のタイトル。Mimmy Lab・黒帳・アイギス・アーク。">
   <meta name="theme-color" content="#ecebff">
   <link rel="icon" type="image/png" href="assets/images/homes/lab-favicon.png">
   <link rel="apple-touch-icon" href="assets/images/homes/lab-favicon.png">
   <link rel="stylesheet" href="styles.css?v=20260615-0000">
-  <link rel="stylesheet" href="homes.css?v=20261213-10">
+  <link rel="stylesheet" href="homes.css?v=20261213-11">
   <script defer src="home-backgrounds.js?v=20261213-3"></script>
+  <script defer src="home-navigation.js?v=20261213"></script>
 </head>
 <body>
-  <main class="page-shell home-page">
+  <main class="page-shell home-page" id="top" tabindex="-1">
     <div class="home-zone home-zone-lab" data-home-zone>
       <div class="home-scene" aria-hidden="true">
         <div class="home-scene-sticky">
@@ -388,5 +402,16 @@
       </section>
     </div>
   </main>
+  <details class="hamburger-menu home-jump-menu" hidden>
+    <summary aria-label="ページ内メニュー">
+      <span></span><span></span><span></span>
+    </summary>
+    <nav class="menu-panel" aria-label="ページ内リンク">
+      <a href="#top">TOP</a>
+      <a href="#mimmy-lab">Mimmy雑多活動</a>
+      <a href="#kurotobari">黒帳</a>
+      <a href="#aegis-arc">アイギス・アーク</a>
+    </nav>
+  </details>
 </body>
 </html>

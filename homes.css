@@ -120,8 +120,9 @@
   color: var(--home-accent);
 }
 
-.home-detail:target {
-  border-color: var(--home-accent);
+.home-detail:target:focus,
+.home-page:target:focus {
+  outline: none;
 }
 
 .home-plots {
@@ -781,4 +782,22 @@
   .home-visual {
     margin-bottom: 20px;
   }
+}
+
+.home-jump-menu {
+  position: fixed;
+  z-index: 5;
+  top: max(12px, env(safe-area-inset-top));
+  right: max(12px, env(safe-area-inset-right));
+}
+
+.home-jump-menu > summary {
+  width: 46px;
+  height: 46px;
+}
+
+.home-jump-menu > summary:focus-visible,
+.home-jump-menu .menu-panel a:focus-visible {
+  outline: 2px solid var(--accent-deep);
+  outline-offset: 2px;
 }
